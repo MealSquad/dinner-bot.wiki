@@ -2,6 +2,7 @@
 - #### Discord
   - [Javacord github](https://github.com/Javacord/Javacord#ide-setup)
   - [Javacord documentation](https://javacord.org/wiki/getting-started/welcome/)
+  - [Example Bot in Javacord](https://github.com/Javacord/Example-Bot)
 - #### Git
   - [basic git commands](https://confluence.atlassian.com/bitbucketserver/basic-git-commands-776639767.html)
   - [git remotes](https://git-scm.com/book/be/v2/Git-Basics-Working-with-Remotes)
